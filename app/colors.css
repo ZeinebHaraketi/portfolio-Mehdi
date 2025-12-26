@@ -1,0 +1,37 @@
+:root {
+  --eng-white: #ffffff;
+  --eng-blue: #1e40af;
+  --eng-light-blue: #3b82f6;
+  --eng-gray: #e5e7eb;
+  --eng-dark: #1f2937;
+  --eng-accent: #8b5cf6;
+  --eng-success: #10b981;
+  --eng-warning: #f59e0b;
+}
+
+.bg-engineering-white { background-color: var(--eng-white); }
+.bg-engineering-blue { background-color: var(--eng-blue); }
+.bg-engineering-light-blue { background-color: var(--eng-light-blue); }
+.bg-engineering-gray { background-color: var(--eng-gray); }
+.bg-engineering-dark { background-color: var(--eng-dark); }
+.bg-engineering-accent { background-color: var(--eng-accent); }
+.bg-engineering-success { background-color: var(--eng-success); }
+.bg-engineering-warning { background-color: var(--eng-warning); }
+
+.text-engineering-white { color: var(--eng-white); }
+.text-engineering-blue { color: var(--eng-blue); }
+.text-engineering-light-blue { color: var(--eng-light-blue); }
+.text-engineering-gray { color: var(--eng-gray); }
+.text-engineering-dark { color: var(--eng-dark); }
+.text-engineering-accent { color: var(--eng-accent); }
+.text-engineering-success { color: var(--eng-success); }
+.text-engineering-warning { color: var(--eng-warning); }
+
+.border-engineering-white { border-color: var(--eng-white); }
+.border-engineering-blue { border-color: var(--eng-blue); }
+.border-engineering-light-blue { border-color: var(--eng-light-blue); }
+.border-engineering-gray { border-color: var(--eng-gray); }
+.border-engineering-dark { border-color: var(--eng-dark); }
+.border-engineering-accent { border-color: var(--eng-accent); }
+.border-engineering-success { border-color: var(--eng-success); }
+.border-engineering-warning { border-color: var(--eng-warning); }
